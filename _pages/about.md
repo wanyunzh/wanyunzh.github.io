@@ -54,8 +54,8 @@ Drug–target Molecular Recognition](https://spj.science.org/doi/10.34133/resear
 * **[Accepted] "[Quantbench: Benchmarking ai methods for quantitative investment.](https://arxiv.org/pdf/2504.18600)"**
     * Saizhuo Wang, Hao Kong, Jiadong Guo, Fengrui Hua, Yiyan Qi, **Wanyun Zhou**, Jiahao Zheng, Xinyu Wang, Lionel M. Ni, Jian Guo
     * *Research, 2025.*
-* **[Under review] "[FinKario: Event-Enhanced Automated Construction of Financial Knowledge Graph.](https://arxiv.org/pdf/2508.00961)"**
+* **[Accepted] "[FinKario: Event-Enhanced Automated Construction of Financial Knowledge Graph.](https://arxiv.org/pdf/2508.00961)"**
     * Xiang Li, Penglei Sun, **Wanyun Zhou**, Zikai Wei, Yongqi Zhang, Xiaowen Chu
-    * *Under review in ACL 2026.*
+    * *ACL 2026.*
 
 
